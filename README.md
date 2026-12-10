@@ -7,7 +7,7 @@
 
 ![Visitors](https://api.visitorbadge.io/api/combined?path=aaryan-sharmaa&labelColor=%23252525&countColor=%2337d67a)
 
-[![Resume](https://img.shields.io/badge/View_Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ep5LLwC7MCNHXteRJPlujs1xbjQr4Iae/view)
+[![Resume](https://img.shields.io/badge/View_Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1qGq_Jt0noLb1A-E4c36moPYeK4_zSbEn/view)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaryan-sharmaa/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aryansharma24022004@gmail.com)
 
